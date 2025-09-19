@@ -1,0 +1,747 @@
+/* ======================== */
+/* 1. Estilos Base */
+/* ======================== */
+body {
+  margin: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+  color: #333; /* Un gris oscuro es más suave que el negro puro */
+  background-color: #fce7f3; /* Un rosa más claro y menos saturado */
+  line-height: 1.6; /* Mejora la legibilidad del texto */
+}
+.seccion-estilo {
+  padding: 50px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.bloque {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.bloque img {
+  width: 300px;
+  height: auto;
+  margin-right: 30px;
+  border-radius: 10px;
+}
+
+.bloque .texto {
+  flex: 1;
+}
+
+.bloque .texto h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.bloque .texto p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f2d0e7;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f5c2de; /* azul oscuro */
+  color: white;
+  padding: 50px 0px;
+  text-align: center;
+}
+
+.imagen-circular {
+  width: 200px; /* Ancho de la imagen */
+  height: 200px; /* Alto de la imagen */
+  background-image: url('diseño.jpg'); /* Reemplaza con la ruta de tu imagen */
+  background-size: cover; /* Recorta la imagen para que llene el contenedor */
+  background-position: center; /* Centra la imagen */
+  border-radius: 50%; /* Forma circular */
+  border: 2px solid #fff; /* Borde opcional */
+  transition: all 0.3s ease; /* Transición suave */
+  cursor: pointer; /* Manito al pasar encima */
+}
+
+
+.imagen-circular:hover {
+  transform: scale(1.1); /* Aumenta el tamaño */
+  border-color: #fce7f3; /* Cambia color del borde (ejemplo rosado) */
+  box-shadow: 0 0 15px rgba(248, 195, 222, 0.7); /* Brillo */
+}
+
+.imagen-circular:hover {
+  transform: scale(1.1); /* Aumenta el tamaño */
+  border-color: #eebed6; /* Cambia color del borde (ejemplo rosado) */
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.7); /* Brillo */
+}
+
+.imagen-circular2 {
+  width: 200px; /* Ancho de la imagen */
+  height: 200px; /* Alto de la imagen */
+  background-image: url('OIP.webp'); /* Reemplaza con la ruta de tu imagen */
+  background-size: cover; /* Recorta la imagen para que llene el contenedor */
+  background-position: center; /* Centra la imagen */
+  border-radius: 50%; /* Forma circular */
+  border: 2px solid #fff; /* Borde opcional */
+  transition: all 0.3s ease; /* Transición suave */
+  cursor: pointer; /* Manito al pasar encima */
+}
+/* Contenedor de las 3 cajas */
+.stats-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px; /* Espacio entre cada caja */
+  margin-top: 40px;
+  flex-wrap: wrap; /* Para que en móvil se acomoden en columna */
+}
+
+/* Caja de cada estadística */
+.stat-box {
+  text-align: center;
+  max-width: 250px;
+  color: #333;
+}
+
+.stat-box h3 {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.stat-box p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.imagen-circular2:hover {
+  transform: scale(1.1); /* Aumenta el tamaño */
+  border-color: #eebed6; /* Cambia color del borde (ejemplo rosado) */
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.7); /* Brillo */
+}
+.imagen-circular3 {
+  width: 200px; /* Ancho de la imagen */
+  height: 200px; /* Alto de la imagen */
+  background-image: url('redes.jpg'); /* Reemplaza con la ruta de tu imagen */
+  background-size: cover; /* Recorta la imagen para que llene el contenedor */
+  background-position: center; /* Centra la imagen */
+  border-radius: 50%; /* Forma circular */
+  border: 2px solid #fff; /* Borde opcional */
+  transition: all 0.3s ease; /* Transición suave */
+  cursor: pointer; /* Manito al pasar encima */
+}
+
+
+.imagen-circular3:hover {
+  transform: scale(1.1); /* Aumenta el tamaño */
+  border-color: #eebed6; /* Cambia color del borde (ejemplo rosado) */
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.7); /* Brillo */
+}
+
+.imagen-circular4 {
+  width: 200px; /* Ancho de la imagen */
+  height: 200px; /* Alto de la imagen */
+  background-image: url('p2.jpg'); /* Reemplaza con la ruta de tu imagen */
+  background-size: cover; /* Recorta la imagen para que llene el contenedor */
+  background-position: center; /* Centra la imagen */
+  border-radius: 50%; /* Forma circular */
+  border: 2px solid #fff; /* Borde opcional */
+  transition: all 0.3s ease; /* Transición suave */
+  cursor: pointer; /* Manito al pasar encima */
+}
+
+
+.imagen-circular4:hover {
+  transform: scale(1.1); /* Aumenta el tamaño */
+  border-color: #eebed6; /* Cambia color del borde (ejemplo rosado) */
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.7); /* Brillo */
+}
+
+/* Contenedor de las 3 cajas */
+.stats-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px; /* Espacio entre cada caja */
+  margin-top: 40px;
+  flex-wrap: wrap; /* Para que en móvil se acomoden en columna */
+
+}
+
+
+/* Caja de cada estadística */
+.stat-box {
+  text-align: center;
+  max-width: 250px;
+  color: #333;
+}
+
+.stat-box h3 {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.stat-box p {
+  font-size: 0.9rem;
+  color: rgb(85, 85, 85);
+}
+.stat-box {
+  max-width: 300px;
+}
+
+.stat-box .icon {
+  background: transparent;
+  border: 2px dashed #ffffff80;
+  border-radius: 50%;
+  width: 300px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+.stat-box .icon img {
+  width: 60%;
+  height: auto;
+  transition: width 0.3s ease; /* <-- Transición */
+}
+
+.stat-box .icon:hover img {
+  width: 80%; /* Cambia el ancho al hacer hover */
+}
+
+
+.stat-box h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.stat-box p {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+.bloque-fondo {
+  /* Cambia esto por tu imagen */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 2rem;
+  border-radius: 20px;
+  color: rgb(20, 19, 19); /* Asegúrate de que el texto se vea sobre la imagen */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 1.5rem;
+  background-color:#f0f0f0;
+}
+
+
+h1, h2, h3 {
+  font-family: 'Helvetica Neue', sans-serif;
+  color: #222; /* Un poco más oscuro para los títulos */
+  margin-top: 0; /* Elimina márgenes superiores por defecto */
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 2.8rem; /* Tamaño más grande para el título principal */
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.8rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+.section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section.gris {
+  background-color: #f0f0f0;
+}
+
+/* Botones Generales */
+.btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #e063a2; /* Usé uno de tus rosas originales para el botón */
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease; /* Suave transición al pasar el ratón */
+}
+
+.btn:hover {
+  background-color: #c74b8c; /* Color más oscuro al pasar el ratón */
+}
+
+/* ======================== */
+/* 2. Cabecera y Navegación */
+/* ======================== */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white; /* o el color que quieras para el fondo */
+  z-index: 1000; /* para que esté encima del resto */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* opcional, para que tenga sombra */
+}
+
+/* Para evitar que el contenido quede oculto debajo del header fijo, 
+  agrega un padding-top al body o al primer elemento después del header,
+  igual a la altura del header (ajusta el valor según tu diseño) */
+
+body {
+  padding-top: 60px; /* ejemplo si tu header mide 60px */
+}
+
+header {
+  font:oblique bold 120%cursive;
+  background-color: #f8e1ee; /* Un rosa muy claro para la cabecera */
+  padding: 1.5rem 2rem; /* Menos padding vertical */
+  text-align: center;
+  border-bottom: 1px solid #f2d0e7; /* Borde más suave */
+}
+
+nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: #666; /* Gris más suave para los enlaces de navegación */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #e063a2; /* Resalta al pasar el ratón */
+}
+
+/* ======================== */
+/* 3. Sección Hero (Presentación principal) */
+/* ======================== */
+.hero {
+  background-color: #fff; /* Fondo blanco para la sección hero */
+  padding: 5rem 2rem;
+  text-align: center;
+  background-image: url('fondo.jpg');
+}
+
+.hero .hero-content {
+  display: flex; /* Activa Flexbox para los elementos hijos */
+  flex-direction: column; /* Por defecto, en columna para móviles */
+  align-items: center; /* Centra verticalmente los elementos en móvil */
+  justify-content: center; /* Centra horizontalmente el contenido */
+  max-width: 1200px; /* Ancho máximo para el contenido del hero */
+  margin: 0 auto; /* Centra el hero-content */
+}
+
+.hero .hero-text {
+  text-align: center; /* Centra el texto en móvil */
+  margin-bottom: 2rem; /* Espacio debajo del texto en móvil */
+}
+
+.hero .hero-text h1 {
+  color: #e063a2; /* Color de tu marca para el título principal */
+  margin-bottom: 0.5rem;
+}
+
+.hero .hero-text p {
+  font-size: 1.3rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero .hero-image img {
+  width: 100%; /* La imagen ocupa todo el ancho disponible en móvil */
+  max-width: 350px; /* Limita el tamaño de la imagen */
+  height: auto;
+  border-radius: 50%; /* Para hacer la imagen redonda, si es de perfil */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Media Queries para pantallas más grandes (Desktop) */
+@media (min-width: 768px) {
+  .hero .hero-content {
+    flex-direction: row; /* Coloca la imagen y el texto uno al lado del otro */
+    text-align: left; /* Alinea el texto a la izquierda en desktop */
+    gap: 4rem; /* Espacio entre la imagen y el texto */
+  }
+
+  .hero .hero-text {
+    flex: 1; /* Permite que el texto ocupe el espacio restante */
+    text-align: left; /* Alinea el texto a la izquierda */
+    margin-bottom: 0; /* Elimina el margen inferior en desktop */
+  }
+
+  .hero .hero-image {
+    flex: 0 0 auto; /* Evita que la imagen se estire */
+    width: 40%; /* La imagen ocupa el 40% del espacio */
+    max-width: 400px; /* Máximo ancho para la imagen en desktop */
+  }
+
+  .hero .hero-image img {
+    border-radius: 8px; /* Si quieres que la imagen no sea redonda en desktop */
+  }
+}
+
+/* ======================== */
+/* 4. Estilos de Imágenes Dobles (Portafolio) */
+/* ======================== */
+.imagenes-dobles {
+  display: flex;
+  justify-content: center;
+  gap: 2rem; /* Más espacio entre las imágenes del portafolio */
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.imagenes-dobles img {
+  width: 100%; /* Ocupa todo el ancho en móvil */
+  max-width: 450px; /* Limita el tamaño de la imagen en pantallas grandes */
+  height: 280px; /* Altura fija para que se vean uniformes en el portafolio */
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+  .imagenes-dobles img {
+    width: 45%; /* Cada imagen ocupa casi la mitad en desktop */
+  }
+}
+
+/* ======================== */
+/* 5. Pie de Página */
+/* ======================== */
+footer {
+  padding: 2rem;
+  background-color: #fce7f3; /* Un gris oscuro para el pie de página */
+  color: rgb(250, 158, 235);
+  text-align: center;
+  font-size: 0.9rem;
+}
+/* Sección: Proyectos (Actualizada)   */
+
+
+.bloque2 {
+  font-family: sans-serif;
+  background-color: #fdfbfd;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.card-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Define la animación para que los elementos se desvanezcan y se deslicen hacia arriba */
+@keyframes fadeInSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  /* Estado inicial para la animación */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInSlideUp 0.6s ease-out forwards;
+
+  display: flex; /* Usar flexbox para organizar el contenido verticalmente */
+  flex-direction: column; /* Apilar elementos verticalmente */
+  align-items: center; /* Centrar horizontalmente los ítems */
+
+  background-color: #f37bc3;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 280px;
+  height: auto;
+  min-height: 250px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1em;
+  text-decoration: none;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Agrega un retraso a cada tarjeta para que aparezcan secuencialmente */
+.card:nth-child(tarjeteta1) {
+  animation-delay: 0s;
+}
+.card:nth-child(tarjeta2) {
+  animation-delay: 0.3s;
+}
+.card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+/* Estilos para la imagen dentro de la tarjeta */
+.card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+/* Efecto de zoom para la imagen al pasar el ratón sobre la tarjeta */
+.card:hover img {
+  transform: scale(1.05);
+}
+
+
+/* Estilos para la sección de Aficiones */
+.aficiones-section {
+  background-color: #53454d; 
+  background-image: url('mi-fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+  .aficiones {
+     background-color: #f37bc3;
+     padding: 20px;
+  }
+    
+
+.aficiones-content {
+  max-width: 900px; /* Limita el ancho del contenido principal */
+  margin: 0 auto; /* Centra el contenido en la página */
+}
+
+.aficiones-intro {
+  font-size: 14px;
+  color: #161616; /* Un gris más claro para el texto introductorio */
+  margin-bottom: 10px;
+  letter-spacing: 1px; /* Espaciado entre letras */
+  text-transform: uppercase; /* Todo en mayúsculas */
+}
+
+.aficiones-title {
+  font-size: 48px; /* Tamaño grande para el título */
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.aficiones-description {
+  font-size: 18px;
+  color: #cccccc; /* Un gris medio para la descripción */
+  margin-bottom: 40px;
+  max-width: 600px; /* Limita el ancho de la descripción */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.aficiones-tags {
+  display: flex; /* Usa flexbox para alinear las etiquetas */
+  justify-content: center; /* Centra las etiquetas horizontalmente */
+  flex-wrap: wrap; /* Permite que las etiquetas salten de línea en pantallas pequeñas */
+  gap: 15px; /* Espacio entre las etiquetas */
+  margin-top: 30px;
+}
+
+.aficion-tag {
+  display: inline-block; /* Permite aplicar padding y margin como un bloque */
+  background-color: #da0ea7; /* Fondo oscuro para las etiquetas */
+  color: #ffffff; /* Texto blanco en las etiquetas */
+  padding: 12px 25px; /* Espaciado interno de las etiquetas */
+  border-radius: 25px; /* Bordes muy redondeados */
+  text-decoration: none; /* Quita el subrayado de los enlaces */
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Transición suave para efectos */
+}
+
+.aficion-tag:hover {
+  background-color: #4e053c; /* Cambia el color al pasar el ratón */
+  transform: translateY(-3px); /* Pequeño efecto de levantamiento */
+}
+
+/* Media Query para pantallas más pequeñas (móviles) */
+@media (max-width: 768px) {
+  .aficiones-title {
+      font-size: 36px; /* Reduce el tamaño del título en móviles */
+  }
+
+  .aficiones-description {
+      font-size: 16px;
+  }
+
+  .aficiones-tags {
+      gap: 10px; /* Reduce el espacio entre las etiquetas en móviles */
+  }
+
+  .aficion-tag {
+      padding: 10px 20px; /* Reduce el padding de las etiquetas en móviles */
+      font-size: 14px;
+  }
+}
+
+
+
+
+
+.icon img {
+  width: 60px; /* Tamaño de los íconos */
+  height: 60px;
+  filter: invert(1); /* Pone los íconos en blanco */
+  margin-bottom: 10px;
+}
+/* Estilos para la sección de Contacto */
+.contact-section {
+  background-color: #f37bc3; /* Fondo oscuro, similar a tu sección de aficiones */
+  color: #e90d68;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact-content {
+  max-width: 600px; /* Limita el ancho del formulario */
+  margin: 0 auto;
+}
+
+.contact-intro {
+  font-size: 14px;
+  color: #aaaaaa;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.contact-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 40px; /* Más espacio debajo del título */
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Espacio entre los grupos de campos */
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Espacio entre la etiqueta y el input */
+}
+
+.form-group label {
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Cuadro exterior en rosado fuerte */
+.seccion-en-cuadro {
+  background-color: #f06292; /* Rosado fuerte */
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Fondo general */
+.seccion-en-cuadro-contenedor {
+  padding: 50px 20px;
+  background-color: #f0f0f0; /* O mantenlo si quieres contraste con el rosado */
+  text-align: center;
+}
+
+/* Inputs y textarea: rosado clarito */
+input,
+textarea {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #fce7f3; /* Rosado claro */
+  color: #333;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+  color: #999999;
+}
+
+/* Al hacer focus (clic) en un campo */
+input:focus,
+textarea:focus {
+  outline: none;
+  background-color: #f8bbd0; /* Rosado más intenso al enfocar */
+}
+
+/* Botón */
+.submit-button {
+  padding: 15px 30px;
+  background-color: #e063a2;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+}
+
+.submit-button:hover {
+  background-color: #e087b5;
+}
+
+
+
+/* Estilo para el cuadro en sí */
+.seccion-en-cuadro {
+  max-width: 800px; /* Limita el ancho del cuadro para que no sea muy grande */
+  margin: 0 auto; /* Centra el cuadro horizontalmente */
+  padding: 40px; /* Espaciado interno para que el contenido no toque los bordes */
+  background-color: #f37bc3; /* Color de fondo del cuadro (blanco) */
+  border: 1px solid #e0e0e0; /* Un borde sutil alrededor del cuadro */
+  border-radius: 10px; /* Esquinas redondeadas */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Una sombra suave para darle profundidad */
+}
